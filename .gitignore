@@ -1,0 +1,10 @@
+# Ignore the large data and model files
+phishing_data.csv
+phishing_model.pkl
+
+# Ignore Python cache files
+__pycache__/
+
+# Ignore virtual environment folders (if you use one)
+.venv/
+venv/
